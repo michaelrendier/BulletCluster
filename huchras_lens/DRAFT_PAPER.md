@@ -150,7 +150,7 @@ and proper motions of the field stars (the `gaia/` bucket exists) are the natura
 
 L_(I|O) − L is identified with −ψ(θ), the Fermat potential (established GR, not a new operator); the lens equation is β = θ − α(θ);
 the difference between the clean path θ and the actual (bent) source position β is the measured L_(I|O) deviation. Time delay:
-Δt ≈ D[(θ−β)²/2 − ψ(θ)]. The machinery is `ValaQuenta/modules/l_io_photon_path` (Kaiser–Squires shear→κ, Poisson solve for ψ, deflection
+Δt ≈ D[(θ−β)²/2 − ψ(θ)]. The machinery is `ValaQuenta/engines/physics/l_io_photon_path` (Kaiser–Squires shear→κ, Poisson solve for ψ, deflection
 α, lens equation).
 
 **Two different "vector fields" in this paper — do not conflate them.** The vector field in the figure below is the **deflection field
@@ -235,7 +235,7 @@ Cody asked for the prediction to come from the **scaled Mind's Eye boxkite monad
 | file | `VAPMIP/scaled_mind_eye_boxkite_kernel_monad.py` (267 lines; "running a boxkite") |
 | class | `MindEyeBoxKiteKernel` (`hub_report`, `throw_fiber`, `run_boxkite`), composing `GaugeEye`/`GaugeHands` over one `BoxKite` |
 | sha256 (first 16) | `e9016cd8ac4570c9` |
-| depends on | `rotary_rerun_monad.py` (`f70810dd724da978`), `19D_boxkite_context_monad.py` (`29e4c1f028390616`), `ValaQuenta/modules/box_kite/maths.py` (last commit `16db8da`) |
+| depends on | `rotary_rerun_monad.py` (`f70810dd724da978`), `19D_boxkite_context_monad.py` (`29e4c1f028390616`), `ValaQuenta/engines/sedenion_algebra/box_kite/maths.py` (last commit `16db8da`) |
 | repository state | VAPMIP HEAD `147e29b` (2026-10-17); ValaQuenta HEAD `fde11c1` |
 | first written | 2026-09-23/24 (commit `e1f06bd`) |
 | not to be confused with | `ptolemy_monad.py` (scalar boxkite, WordNet sentence context); the scalar and scaled kites are different objects |
@@ -274,7 +274,7 @@ measurement; a test can be biased toward its own null (R2); κ and ψ were noise
 | HTTP range-read FITS header walk + cutout read | **probe only** (`probe/insitu_probe.py`); not in the core; the spec's `s3_fits` adapter is **not built** (core README: FITS/HDF5/TAP evaluation adapters not yet built) |
 | `in_situ.ptorrent` format (rungs, items, bytes-read accounting, queue states) | **design only** (`PTorrent/in_situ/huchras_lens/README.md`) |
 | console In Situ layer (queue right, detail bottom, `\t` focus, tabs on top) | **design discussed; nothing built**; an existing curses shell + wizard + settings is the base (`PTorrent/releases/curses/ptorrent_gui`) |
-| κ→ψ→α→β chain | **exists** (`ValaQuenta/modules/l_io_photon_path`), weak-lensing only |
+| κ→ψ→α→β chain | **exists** (`ValaQuenta/engines/physics/l_io_photon_path`), weak-lensing only |
 | forward lens model for Q2237 (published model) | **does not exist here** |
 | dynamic Lagrangian L_(I|O) with a refractive index n(x) | **does not exist** |
 | 2-D image ptychography (ePIE or equivalent) | **does not exist** (1-D CMB variant only) |

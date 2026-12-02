@@ -6,9 +6,9 @@ Source: NRAO TAP query (`survey_fullpol.py`), full-polarization rows (RL/LR) wit
 
 | # | project | rows | observed | bands (cm) | configuration | why |
 |---|---|---|---|---|---|---|
-| 1 | 13A-534 | 3491 | 2013-06-30 to 2014-02-22 | 1.95, 3.46 | A, B, C | 8 months, A/B/C configurations: the largest multi-epoch, multi-configuration full-polarization set (the projects' science goals were not looked up; they are chosen by coverage) |
+| 1 | 13A-534 | 3491 | 2013-06-30 to 2014-02-22 | 1.95, 3.46 | A, B, C | 8 months, A/B/C configurations: the largest multi-epoch, multi-configuration full-polarization set (the projects' science goals were not looked up; they are chosen by coverage) **Size: 149 GB (as requested at NRAO, Cody 2026-11-29); awaiting the link.** |
 | 2 | 14A-209 | 2907 | 2014-04-25 to 2015-02-20 | 0.69, 1.95, 3.46 | A, B, D | 10 months, three bands (0.7, 2, 3.5 cm), A/B/D: the second multi-epoch set |
-| 3 | BY143 | 1452 | 2018-09-21 to 2018-10-27 | 0.69, 3.46 | D | Sep-Oct 2018, D configuration (D configuration favours extended emission), 0.7 and 3.5 cm |
+| 3 | BY143 | 1452 | 2018-09-21 to 2018-10-27 | 0.69, 3.46 | D | Sep-Oct 2018, D configuration (D configuration favours extended emission), 0.7 and 3.5 cm **Size: 80.2 GB in 2 execution blocks (NRAO TAP estimates, 2026-12-01): `BY143.sb35614710.eb35615702.58382.87848212963` (2018-09-21, 41.1 GB) and `BY143.sb35692025.eb35725321.58417.77548457176` (2018-10-26, 39.1 GB). NRAO WARNING on the 2018-09-21 block (Cody, 2026-12-01): some scheduled scans may have been skipped; the data is probably still usable. Keep the warning with the file; check which scans are present before using it.** |
 | 4 | 18A-416 | 1030 | 2018-03-04 to 2018-04-23 | 0.75, 3.54 | A | 2018, A configuration, 0.75 and 3.5 cm |
 | 5 | 22A-327 | 910 | 2022-05-28 to 2022-06-12 | 1.03, 1.66, 2.48 | A | 2022, A configuration, 1.0 to 2.5 cm (recent epoch) |
 | 6 | 23A-079 | 735 | 2023-01-30 to 2023-04-18 | 0.75, 1.03, 1.66 | B | 2023, B configuration, 0.75 to 1.7 cm |

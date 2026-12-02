@@ -92,6 +92,12 @@ charts both monotone in ln(s), with GR/QM attached by hand. Chased, not claimed.
 wall and back down" oscillation as the disk warp; the Witch's Hat potential as
 the resonation chamber for the star particles.
 
+## Data warnings
+
+Warnings that came with the observational data used or requested for this work. A warning stays with the data it names; none of these has been checked against the visibilities yet.
+
+* **NRAO VLA project BY143, execution block `BY143.sb35614710.eb35615702.58382.87848212963` (observed 2018-09-21, D configuration, 0.69 and 3.46 cm, Sgr A* field; 41.1 GB).** NRAO warns that some scheduled scans may have been skipped. The data are probably still usable (NRAO's warning as relayed by the data requester on 2026-12-01; the original wording of the notice was not kept, so it is not quoted). Before this block is used for any result: list the scans actually present, compare them with the schedule, and state in that result which scans are missing. The other BY143 block (`BY143.sb35692025.eb35725321.58417.77548457176`, 2018-10-26) carries no such warning. Source of the sizes and block names: NRAO TAP query, 2026-12-01; request list `already_evaluated/Dust/SgrA_star/GC_NRAO_REQUEST_LIST.md`.
+
 ---
 
 ## Status

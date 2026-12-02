@@ -23,7 +23,7 @@ import sys, glob
 import numpy as np
 from astropy.io import fits
 
-sys.path.insert(0, "/home/rendier/Projects/ThePlace/ValaQuenta/modules/l_io_photon_path")
+sys.path.insert(0, "/home/rendier/Projects/ThePlace/ValaQuenta/engines/physics/l_io_photon_path")
 from maths import bounded_lensing_pipeline
 
 PIX   = "/home/rendier/Projects/ThePlace/BulletCluster/optical/jwst/prepped/pixel_field"

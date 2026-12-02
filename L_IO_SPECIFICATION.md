@@ -226,7 +226,7 @@ wait for `kappa ~ 1`.
 ## References in this repo
 
 - `optical/jwst/l_io_lensing.py` — steps 1–4
-- `ValaQuenta/modules/l_io_photon_path/maths.py` — `bounded_lensing_pipeline`
+- `ValaQuenta/engines/physics/l_io_photon_path/maths.py` — `bounded_lensing_pipeline`
 - `xray/kappa_EB_test.py` — the E/B null
 - `xray/lio_vs_ptychography.py` — the psi-is-integrated-noise test
 - `xray/kappa_vs_xray_vs_nfw.py` — the shape test

@@ -28,7 +28,7 @@ Smoothed noise has no peak; it just rolls off at the kernel scale.
 import sys, glob, os
 import numpy as np
 
-sys.path.insert(0, "/home/rendier/Projects/ThePlace/ValaQuenta/modules/l_io_photon_path")
+sys.path.insert(0, "/home/rendier/Projects/ThePlace/ValaQuenta/engines/physics/l_io_photon_path")
 from maths import bounded_lensing_pipeline
 
 PIX  = "/home/rendier/Projects/ThePlace/BulletCluster/optical/jwst/prepped/pixel_field"

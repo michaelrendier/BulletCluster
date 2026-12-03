@@ -1,0 +1,2992 @@
+[
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o008_t004_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o008_t004_miri_ch4-short_x1d.fits",
+  "size": 267840
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o004_t004_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o004_t004_miri_ch4-short_x1d.fits",
+  "size": 267840
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o010_t004_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o010_t004_miri_ch4-short_x1d.fits",
+  "size": 267840
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o008_t004_miri_ch4-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o008_t004_miri_ch4-medium_x1d.fits",
+  "size": 282240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o004_t004_miri_ch4-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o004_t004_miri_ch4-medium_x1d.fits",
+  "size": 282240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o009_t002_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o009_t002_miri_ch4-short_x1d.fits",
+  "size": 285120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o010_t004_miri_ch4-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o010_t004_miri_ch4-medium_x1d.fits",
+  "size": 285120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-c1005_t002_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-c1005_t002_miri_ch4-short_x1d.fits",
+  "size": 288000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o008_t004_miri_ch4-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o008_t004_miri_ch4-long_x1d.fits",
+  "size": 299520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o004_t004_miri_ch4-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o004_t004_miri_ch4-long_x1d.fits",
+  "size": 299520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o010_t004_miri_ch4-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o010_t004_miri_ch4-long_x1d.fits",
+  "size": 299520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o009_t002_miri_ch4-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o009_t002_miri_ch4-medium_x1d.fits",
+  "size": 302400
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-c1005_t002_miri_ch4-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-c1005_t002_miri_ch4-medium_x1d.fits",
+  "size": 305280
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o008_t004_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o008_t004_miri_ch3-short_x1d.fits",
+  "size": 308160
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o004_t004_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o004_t004_miri_ch3-short_x1d.fits",
+  "size": 308160
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o010_t004_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o010_t004_miri_ch3-short_x1d.fits",
+  "size": 308160
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o009_t002_miri_ch4-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o009_t002_miri_ch4-long_x1d.fits",
+  "size": 316800
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-c1005_t002_miri_ch4-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-c1005_t002_miri_ch4-long_x1d.fits",
+  "size": 319680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o009_t002_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o009_t002_miri_ch3-short_x1d.fits",
+  "size": 328320
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-c1005_t002_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-c1005_t002_miri_ch3-short_x1d.fits",
+  "size": 328320
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o008_t004_miri_ch3-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o008_t004_miri_ch3-medium_x1d.fits",
+  "size": 331200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o004_t004_miri_ch3-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o004_t004_miri_ch3-medium_x1d.fits",
+  "size": 331200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o010_t004_miri_ch3-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o010_t004_miri_ch3-medium_x1d.fits",
+  "size": 331200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o008_t004_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o008_t004_miri_ch2-short_x1d.fits",
+  "size": 345600
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o004_t004_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o004_t004_miri_ch2-short_x1d.fits",
+  "size": 345600
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o010_t004_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o010_t004_miri_ch2-short_x1d.fits",
+  "size": 345600
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o009_t002_miri_ch3-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o009_t002_miri_ch3-medium_x1d.fits",
+  "size": 348480
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-c1005_t002_miri_ch3-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-c1005_t002_miri_ch3-medium_x1d.fits",
+  "size": 351360
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o008_t004_miri_ch3-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o008_t004_miri_ch3-long_x1d.fits",
+  "size": 357120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o004_t004_miri_ch3-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o004_t004_miri_ch3-long_x1d.fits",
+  "size": 357120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o010_t004_miri_ch3-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o010_t004_miri_ch3-long_x1d.fits",
+  "size": 357120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o008_t004_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o008_t004_miri_ch1-short_x1d.fits",
+  "size": 360000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o004_t004_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o004_t004_miri_ch1-short_x1d.fits",
+  "size": 360000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o010_t004_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o010_t004_miri_ch1-short_x1d.fits",
+  "size": 360000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o009_t002_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o009_t002_miri_ch2-short_x1d.fits",
+  "size": 365760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-c1005_t002_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-c1005_t002_miri_ch2-short_x1d.fits",
+  "size": 368640
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o009_t002_miri_ch3-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o009_t002_miri_ch3-long_x1d.fits",
+  "size": 374400
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o008_t004_miri_ch2-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o008_t004_miri_ch2-medium_x1d.fits",
+  "size": 374400
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o004_t004_miri_ch2-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o004_t004_miri_ch2-medium_x1d.fits",
+  "size": 374400
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o010_t004_miri_ch2-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o010_t004_miri_ch2-medium_x1d.fits",
+  "size": 374400
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o009_t002_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o009_t002_miri_ch1-short_x1d.fits",
+  "size": 377280
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-c1005_t002_miri_ch3-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-c1005_t002_miri_ch3-long_x1d.fits",
+  "size": 377280
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-c1005_t002_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-c1005_t002_miri_ch1-short_x1d.fits",
+  "size": 380160
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o008_t004_miri_ch1-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o008_t004_miri_ch1-medium_x1d.fits",
+  "size": 391680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o004_t004_miri_ch1-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o004_t004_miri_ch1-medium_x1d.fits",
+  "size": 391680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o010_t004_miri_ch1-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o010_t004_miri_ch1-medium_x1d.fits",
+  "size": 391680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o009_t002_miri_ch2-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o009_t002_miri_ch2-medium_x1d.fits",
+  "size": 394560
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-c1005_t002_miri_ch2-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-c1005_t002_miri_ch2-medium_x1d.fits",
+  "size": 394560
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o008_t004_miri_ch2-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o008_t004_miri_ch2-long_x1d.fits",
+  "size": 406080
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o004_t004_miri_ch2-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o004_t004_miri_ch2-long_x1d.fits",
+  "size": 406080
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o010_t004_miri_ch2-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o010_t004_miri_ch2-long_x1d.fits",
+  "size": 406080
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o009_t002_miri_ch1-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o009_t002_miri_ch1-medium_x1d.fits",
+  "size": 408960
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-c1005_t002_miri_ch1-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-c1005_t002_miri_ch1-medium_x1d.fits",
+  "size": 411840
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o008_t004_miri_ch1-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o008_t004_miri_ch1-long_x1d.fits",
+  "size": 423360
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o004_t004_miri_ch1-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o004_t004_miri_ch1-long_x1d.fits",
+  "size": 423360
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o010_t004_miri_ch1-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o010_t004_miri_ch1-long_x1d.fits",
+  "size": 423360
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o009_t002_miri_ch2-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o009_t002_miri_ch2-long_x1d.fits",
+  "size": 426240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-c1005_t002_miri_ch2-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-c1005_t002_miri_ch2-long_x1d.fits",
+  "size": 426240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o009_t002_miri_ch1-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o009_t002_miri_ch1-long_x1d.fits",
+  "size": 440640
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-c1005_t002_miri_ch1-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-c1005_t002_miri_ch1-long_x1d.fits",
+  "size": 443520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o006_t007_nirspec_g395h-f290lp_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o006_t007_nirspec_g395h-f290lp_x1d.fits",
+  "size": 688320
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o005_t001_nirspec_g395h-f290lp_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o005_t001_nirspec_g395h-f290lp_x1d.fits",
+  "size": 688320
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o006_t007_nirspec_g235h-f170lp_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o006_t007_nirspec_g235h-f170lp_x1d.fits",
+  "size": 720000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o005_t001_nirspec_g235h-f170lp_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o005_t001_nirspec_g235h-f170lp_x1d.fits",
+  "size": 720000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o008_t004_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o008_t004_miri_ch4-short_s3d.fits",
+  "size": 7539840
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o004_t004_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o004_t004_miri_ch4-short_s3d.fits",
+  "size": 7539840
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o010_t004_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o010_t004_miri_ch4-short_s3d.fits",
+  "size": 8576640
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o008_t004_miri_ch4-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o008_t004_miri_ch4-medium_s3d.fits",
+  "size": 8749440
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o004_t004_miri_ch4-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o004_t004_miri_ch4-medium_s3d.fits",
+  "size": 8749440
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o009_t002_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o009_t002_miri_ch4-short_s3d.fits",
+  "size": 9138240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-c1005_t002_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-c1005_t002_miri_ch4-short_s3d.fits",
+  "size": 9141120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o008_t004_miri_ch4-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o008_t004_miri_ch4-long_s3d.fits",
+  "size": 9889920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o010_t004_miri_ch4-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o010_t004_miri_ch4-medium_s3d.fits",
+  "size": 9959040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o004_t004_miri_ch4-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o004_t004_miri_ch4-long_s3d.fits",
+  "size": 10558080
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o009_t002_miri_ch4-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o009_t002_miri_ch4-medium_s3d.fits",
+  "size": 10601280
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-c1005_t002_miri_ch4-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-c1005_t002_miri_ch4-medium_s3d.fits",
+  "size": 10604160
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o010_t004_miri_ch4-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o010_t004_miri_ch4-long_s3d.fits",
+  "size": 11260800
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o009_t002_miri_ch4-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o009_t002_miri_ch4-long_s3d.fits",
+  "size": 11995200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-c1005_t002_miri_ch4-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-c1005_t002_miri_ch4-long_s3d.fits",
+  "size": 11998080
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o008_t004_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o008_t004_miri_ch3-short_s3d.fits",
+  "size": 18912960
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o004_t004_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o004_t004_miri_ch3-short_s3d.fits",
+  "size": 19915200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o008_t004_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o008_t004_miri_ch2-short_s3d.fits",
+  "size": 20214720
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o004_t004_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o004_t004_miri_ch2-short_s3d.fits",
+  "size": 21424320
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o008_t004_miri_ch3-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o008_t004_miri_ch3-medium_s3d.fits",
+  "size": 21896640
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o004_t004_miri_ch3-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o004_t004_miri_ch3-medium_s3d.fits",
+  "size": 21896640
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o010_t004_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o010_t004_miri_ch3-short_s3d.fits",
+  "size": 21931200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o008_t004_miri_ch2-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o008_t004_miri_ch2-medium_s3d.fits",
+  "size": 23394240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o010_t004_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o010_t004_miri_ch2-short_s3d.fits",
+  "size": 23785920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o009_t002_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o009_t002_miri_ch3-short_s3d.fits",
+  "size": 24071040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-c1005_t002_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-c1005_t002_miri_ch3-short_s3d.fits",
+  "size": 24073920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o010_t004_miri_ch3-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o010_t004_miri_ch3-medium_s3d.fits",
+  "size": 24177600
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o008_t004_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o008_t004_miri_ch1-short_s3d.fits",
+  "size": 24350400
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o004_t004_miri_ch2-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o004_t004_miri_ch2-medium_s3d.fits",
+  "size": 24788160
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o008_t004_miri_ch3-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o008_t004_miri_ch3-long_s3d.fits",
+  "size": 25191360
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o004_t004_miri_ch3-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o004_t004_miri_ch3-long_s3d.fits",
+  "size": 25191360
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o009_t002_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o009_t002_miri_ch2-short_s3d.fits",
+  "size": 26294400
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-c1005_t002_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-c1005_t002_miri_ch2-short_s3d.fits",
+  "size": 26297280
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o009_t002_miri_ch3-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o009_t002_miri_ch3-medium_s3d.fits",
+  "size": 26593920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-c1005_t002_miri_ch3-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-c1005_t002_miri_ch3-medium_s3d.fits",
+  "size": 26596800
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o004_t004_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o004_t004_miri_ch1-short_s3d.fits",
+  "size": 26976960
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o008_t004_miri_ch2-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o008_t004_miri_ch2-long_s3d.fits",
+  "size": 27011520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o010_t004_miri_ch2-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o010_t004_miri_ch2-medium_s3d.fits",
+  "size": 27529920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o010_t004_miri_ch3-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o010_t004_miri_ch3-long_s3d.fits",
+  "size": 27829440
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o008_t004_miri_ch1-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o008_t004_miri_ch1-medium_s3d.fits",
+  "size": 28094400
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o010_t004_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o010_t004_miri_ch1-short_s3d.fits",
+  "size": 28416960
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o004_t004_miri_ch2-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o004_t004_miri_ch2-long_s3d.fits",
+  "size": 28635840
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o009_t002_miri_ch2-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o009_t002_miri_ch2-medium_s3d.fits",
+  "size": 30418560
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-c1005_t002_miri_ch2-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-c1005_t002_miri_ch2-medium_s3d.fits",
+  "size": 30421440
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o009_t002_miri_ch3-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o009_t002_miri_ch3-long_s3d.fits",
+  "size": 30614400
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-c1005_t002_miri_ch3-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-c1005_t002_miri_ch3-long_s3d.fits",
+  "size": 30617280
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o004_t004_miri_ch1-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o004_t004_miri_ch1-medium_s3d.fits",
+  "size": 31124160
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o009_t002_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o009_t002_miri_ch1-short_s3d.fits",
+  "size": 31259520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-c1005_t002_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-c1005_t002_miri_ch1-short_s3d.fits",
+  "size": 31262400
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o010_t004_miri_ch2-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o010_t004_miri_ch2-long_s3d.fits",
+  "size": 31803840
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o008_t004_miri_ch1-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o008_t004_miri_ch1-long_s3d.fits",
+  "size": 32391360
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o010_t004_miri_ch1-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o010_t004_miri_ch1-medium_s3d.fits",
+  "size": 32794560
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o009_t002_miri_ch2-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o009_t002_miri_ch2-long_s3d.fits",
+  "size": 35141760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-c1005_t002_miri_ch2-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-c1005_t002_miri_ch2-long_s3d.fits",
+  "size": 35144640
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o004_t004_miri_ch1-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o004_t004_miri_ch1-long_s3d.fits",
+  "size": 35881920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o009_t002_miri_ch1-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o009_t002_miri_ch1-medium_s3d.fits",
+  "size": 36074880
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-c1005_t002_miri_ch1-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-c1005_t002_miri_ch1-medium_s3d.fits",
+  "size": 36077760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o010_t004_miri_ch1-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o010_t004_miri_ch1-long_s3d.fits",
+  "size": 37805760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o009_t002_miri_ch1-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o009_t002_miri_ch1-long_s3d.fits",
+  "size": 41592960
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-c1005_t002_miri_ch1-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-c1005_t002_miri_ch1-long_s3d.fits",
+  "size": 41595840
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o006_t007_nirspec_g395h-f290lp_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o006_t007_nirspec_g395h-f290lp_s3d.fits",
+  "size": 174974400
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o005_t001_nirspec_g395h-f290lp_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o005_t001_nirspec_g395h-f290lp_s3d.fits",
+  "size": 174974400
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o006_t007_nirspec_g235h-f170lp_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o006_t007_nirspec_g235h-f170lp_s3d.fits",
+  "size": 184847040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01266-o005_t001_nirspec_g235h-f170lp_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1266/jw01266-o005_t001_nirspec_g235h-f170lp_s3d.fits",
+  "size": 184847040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01939-o002_t001_nirspec_g235h-f170lp_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1939/jw01939-o002_t001_nirspec_g235h-f170lp_x1d.fits",
+  "size": 725760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01939-o012_t001_nirspec_g235h-f170lp_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1939/jw01939-o012_t001_nirspec_g235h-f170lp_x1d.fits",
+  "size": 725760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01939-o002_t001_nirspec_g235h-f170lp_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1939/jw01939-o002_t001_nirspec_g235h-f170lp_s3d.fits",
+  "size": 1128922560
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01939-o012_t001_nirspec_g235h-f170lp_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/1939/jw01939-o012_t001_nirspec_g235h-f170lp_s3d.fits",
+  "size": 1128925440
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o034_t004_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o034_t004_miri_ch4-short_x1d.fits",
+  "size": 241920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o038_t004_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o038_t004_miri_ch4-short_x1d.fits",
+  "size": 241920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o004_t002_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o004_t002_miri_ch4-short_x1d.fits",
+  "size": 241920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o026_t002_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o026_t002_miri_ch4-short_x1d.fits",
+  "size": 241920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o010_t002_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o010_t002_miri_ch4-short_x1d.fits",
+  "size": 241920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o012_t002_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o012_t002_miri_ch4-short_x1d.fits",
+  "size": 241920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o037_t003_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o037_t003_miri_ch4-short_x1d.fits",
+  "size": 241920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o008_t002_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o008_t002_miri_ch4-short_x1d.fits",
+  "size": 241920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o022_t002_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o022_t002_miri_ch4-short_x1d.fits",
+  "size": 241920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o006_t002_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o006_t002_miri_ch4-short_x1d.fits",
+  "size": 241920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o024_t002_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o024_t002_miri_ch4-short_x1d.fits",
+  "size": 241920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o033_t003_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o033_t003_miri_ch4-short_x1d.fits",
+  "size": 241920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o023_t001_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o023_t001_miri_ch4-short_x1d.fits",
+  "size": 244800
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o021_t001_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o021_t001_miri_ch4-short_x1d.fits",
+  "size": 244800
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o025_t001_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o025_t001_miri_ch4-short_x1d.fits",
+  "size": 244800
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o011_t001_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o011_t001_miri_ch4-short_x1d.fits",
+  "size": 244800
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o027_t001_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o027_t001_miri_ch4-short_x1d.fits",
+  "size": 244800
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o007_t001_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o007_t001_miri_ch4-short_x1d.fits",
+  "size": 247680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o003_t001_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o003_t001_miri_ch4-short_x1d.fits",
+  "size": 247680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1003_t002_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1003_t002_miri_ch4-short_x1d.fits",
+  "size": 262080
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1002_t001_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1002_t001_miri_ch4-short_x1d.fits",
+  "size": 267840
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1002_t002_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1002_t002_miri_ch4-short_x1d.fits",
+  "size": 276480
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1003_t001_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1003_t001_miri_ch4-short_x1d.fits",
+  "size": 279360
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o034_t004_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o034_t004_miri_ch3-short_x1d.fits",
+  "size": 282240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o038_t004_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o038_t004_miri_ch3-short_x1d.fits",
+  "size": 282240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o004_t002_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o004_t002_miri_ch3-short_x1d.fits",
+  "size": 282240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o026_t002_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o026_t002_miri_ch3-short_x1d.fits",
+  "size": 282240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o012_t002_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o012_t002_miri_ch3-short_x1d.fits",
+  "size": 282240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o037_t003_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o037_t003_miri_ch3-short_x1d.fits",
+  "size": 282240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o008_t002_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o008_t002_miri_ch3-short_x1d.fits",
+  "size": 282240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o010_t002_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o010_t002_miri_ch3-short_x1d.fits",
+  "size": 282240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o022_t002_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o022_t002_miri_ch3-short_x1d.fits",
+  "size": 282240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o006_t002_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o006_t002_miri_ch3-short_x1d.fits",
+  "size": 282240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o024_t002_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o024_t002_miri_ch3-short_x1d.fits",
+  "size": 282240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o033_t003_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o033_t003_miri_ch3-short_x1d.fits",
+  "size": 282240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o021_t001_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o021_t001_miri_ch3-short_x1d.fits",
+  "size": 285120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o023_t001_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o023_t001_miri_ch3-short_x1d.fits",
+  "size": 285120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o025_t001_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o025_t001_miri_ch3-short_x1d.fits",
+  "size": 285120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o027_t001_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o027_t001_miri_ch3-short_x1d.fits",
+  "size": 285120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o007_t001_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o007_t001_miri_ch3-short_x1d.fits",
+  "size": 288000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o011_t001_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o011_t001_miri_ch3-short_x1d.fits",
+  "size": 288000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o003_t001_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o003_t001_miri_ch3-short_x1d.fits",
+  "size": 288000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1003_t002_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1003_t002_miri_ch3-short_x1d.fits",
+  "size": 302400
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1002_t001_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1002_t001_miri_ch3-short_x1d.fits",
+  "size": 311040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1002_t002_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1002_t002_miri_ch3-short_x1d.fits",
+  "size": 316800
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o034_t004_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o034_t004_miri_ch2-short_x1d.fits",
+  "size": 319680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o038_t004_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o038_t004_miri_ch2-short_x1d.fits",
+  "size": 319680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o004_t002_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o004_t002_miri_ch2-short_x1d.fits",
+  "size": 319680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o026_t002_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o026_t002_miri_ch2-short_x1d.fits",
+  "size": 319680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o010_t002_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o010_t002_miri_ch2-short_x1d.fits",
+  "size": 319680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o012_t002_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o012_t002_miri_ch2-short_x1d.fits",
+  "size": 319680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o037_t003_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o037_t003_miri_ch2-short_x1d.fits",
+  "size": 319680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o008_t002_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o008_t002_miri_ch2-short_x1d.fits",
+  "size": 319680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o022_t002_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o022_t002_miri_ch2-short_x1d.fits",
+  "size": 319680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o006_t002_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o006_t002_miri_ch2-short_x1d.fits",
+  "size": 319680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o024_t002_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o024_t002_miri_ch2-short_x1d.fits",
+  "size": 319680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o033_t003_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o033_t003_miri_ch2-short_x1d.fits",
+  "size": 319680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1003_t001_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1003_t001_miri_ch3-short_x1d.fits",
+  "size": 319680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o023_t001_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o023_t001_miri_ch2-short_x1d.fits",
+  "size": 325440
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o021_t001_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o021_t001_miri_ch2-short_x1d.fits",
+  "size": 325440
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o007_t001_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o007_t001_miri_ch2-short_x1d.fits",
+  "size": 325440
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o011_t001_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o011_t001_miri_ch2-short_x1d.fits",
+  "size": 325440
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o025_t001_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o025_t001_miri_ch2-short_x1d.fits",
+  "size": 325440
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o027_t001_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o027_t001_miri_ch2-short_x1d.fits",
+  "size": 325440
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o003_t001_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o003_t001_miri_ch2-short_x1d.fits",
+  "size": 325440
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o034_t004_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o034_t004_miri_ch1-short_x1d.fits",
+  "size": 331200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o038_t004_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o038_t004_miri_ch1-short_x1d.fits",
+  "size": 331200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o004_t002_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o004_t002_miri_ch1-short_x1d.fits",
+  "size": 331200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o010_t002_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o010_t002_miri_ch1-short_x1d.fits",
+  "size": 331200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o012_t002_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o012_t002_miri_ch1-short_x1d.fits",
+  "size": 331200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o037_t003_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o037_t003_miri_ch1-short_x1d.fits",
+  "size": 331200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o008_t002_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o008_t002_miri_ch1-short_x1d.fits",
+  "size": 331200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o006_t002_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o006_t002_miri_ch1-short_x1d.fits",
+  "size": 331200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o033_t003_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o033_t003_miri_ch1-short_x1d.fits",
+  "size": 331200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o026_t002_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o026_t002_miri_ch1-short_x1d.fits",
+  "size": 334080
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o022_t002_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o022_t002_miri_ch1-short_x1d.fits",
+  "size": 334080
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o024_t002_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o024_t002_miri_ch1-short_x1d.fits",
+  "size": 334080
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o021_t001_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o021_t001_miri_ch1-short_x1d.fits",
+  "size": 336960
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o023_t001_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o023_t001_miri_ch1-short_x1d.fits",
+  "size": 336960
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o011_t001_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o011_t001_miri_ch1-short_x1d.fits",
+  "size": 336960
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o025_t001_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o025_t001_miri_ch1-short_x1d.fits",
+  "size": 336960
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o027_t001_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o027_t001_miri_ch1-short_x1d.fits",
+  "size": 336960
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o007_t001_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o007_t001_miri_ch1-short_x1d.fits",
+  "size": 339840
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o003_t001_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o003_t001_miri_ch1-short_x1d.fits",
+  "size": 339840
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1003_t002_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1003_t002_miri_ch2-short_x1d.fits",
+  "size": 339840
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1002_t001_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1002_t001_miri_ch2-short_x1d.fits",
+  "size": 348480
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1003_t002_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1003_t002_miri_ch1-short_x1d.fits",
+  "size": 351360
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1002_t002_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1002_t002_miri_ch2-short_x1d.fits",
+  "size": 354240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1003_t001_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1003_t001_miri_ch2-short_x1d.fits",
+  "size": 357120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1002_t001_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1002_t001_miri_ch1-short_x1d.fits",
+  "size": 360000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1003_t001_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1003_t001_miri_ch1-short_x1d.fits",
+  "size": 368640
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1002_t002_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1002_t002_miri_ch1-short_x1d.fits",
+  "size": 368640
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o011_t001_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o011_t001_miri_ch4-short_s3d.fits",
+  "size": 10247040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o034_t004_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o034_t004_miri_ch4-short_s3d.fits",
+  "size": 10854720
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o038_t004_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o038_t004_miri_ch4-short_s3d.fits",
+  "size": 10854720
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o004_t002_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o004_t002_miri_ch4-short_s3d.fits",
+  "size": 10854720
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o010_t002_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o010_t002_miri_ch4-short_s3d.fits",
+  "size": 10854720
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o037_t003_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o037_t003_miri_ch4-short_s3d.fits",
+  "size": 10854720
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o006_t002_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o006_t002_miri_ch4-short_s3d.fits",
+  "size": 10854720
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o033_t003_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o033_t003_miri_ch4-short_s3d.fits",
+  "size": 10854720
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o007_t001_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o007_t001_miri_ch4-short_s3d.fits",
+  "size": 10860480
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o003_t001_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o003_t001_miri_ch4-short_s3d.fits",
+  "size": 10860480
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1002_t001_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1002_t001_miri_ch4-short_s3d.fits",
+  "size": 10903680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o026_t002_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o026_t002_miri_ch4-short_s3d.fits",
+  "size": 11453760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o012_t002_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o012_t002_miri_ch4-short_s3d.fits",
+  "size": 11453760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o008_t002_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o008_t002_miri_ch4-short_s3d.fits",
+  "size": 11453760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o022_t002_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o022_t002_miri_ch4-short_s3d.fits",
+  "size": 11453760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o024_t002_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o024_t002_miri_ch4-short_s3d.fits",
+  "size": 11453760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o023_t001_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o023_t001_miri_ch4-short_s3d.fits",
+  "size": 11459520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o021_t001_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o021_t001_miri_ch4-short_s3d.fits",
+  "size": 11459520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o025_t001_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o025_t001_miri_ch4-short_s3d.fits",
+  "size": 11459520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o027_t001_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o027_t001_miri_ch4-short_s3d.fits",
+  "size": 11459520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1003_t002_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1003_t002_miri_ch4-short_s3d.fits",
+  "size": 11496960
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1003_t001_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1003_t001_miri_ch4-short_s3d.fits",
+  "size": 11525760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1002_t002_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1002_t002_miri_ch4-short_s3d.fits",
+  "size": 11531520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o011_t001_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o011_t001_miri_ch3-short_s3d.fits",
+  "size": 28566720
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o034_t004_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o034_t004_miri_ch3-short_s3d.fits",
+  "size": 30983040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o038_t004_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o038_t004_miri_ch3-short_s3d.fits",
+  "size": 30983040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o004_t002_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o004_t002_miri_ch3-short_s3d.fits",
+  "size": 30983040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o012_t002_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o012_t002_miri_ch3-short_s3d.fits",
+  "size": 30983040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o037_t003_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o037_t003_miri_ch3-short_s3d.fits",
+  "size": 30983040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o008_t002_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o008_t002_miri_ch3-short_s3d.fits",
+  "size": 30983040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o010_t002_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o010_t002_miri_ch3-short_s3d.fits",
+  "size": 30983040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o006_t002_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o006_t002_miri_ch3-short_s3d.fits",
+  "size": 30983040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o033_t003_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o033_t003_miri_ch3-short_s3d.fits",
+  "size": 30983040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o007_t001_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o007_t001_miri_ch3-short_s3d.fits",
+  "size": 30988800
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o003_t001_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o003_t001_miri_ch3-short_s3d.fits",
+  "size": 30988800
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1002_t001_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1002_t001_miri_ch3-short_s3d.fits",
+  "size": 31032000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1002_t002_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1002_t002_miri_ch3-short_s3d.fits",
+  "size": 31060800
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o026_t002_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o026_t002_miri_ch3-short_s3d.fits",
+  "size": 32181120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o022_t002_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o022_t002_miri_ch3-short_s3d.fits",
+  "size": 32181120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o024_t002_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o024_t002_miri_ch3-short_s3d.fits",
+  "size": 32181120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o021_t001_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o021_t001_miri_ch3-short_s3d.fits",
+  "size": 32186880
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o023_t001_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o023_t001_miri_ch3-short_s3d.fits",
+  "size": 32186880
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o025_t001_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o025_t001_miri_ch3-short_s3d.fits",
+  "size": 32186880
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o027_t001_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o027_t001_miri_ch3-short_s3d.fits",
+  "size": 32186880
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1003_t002_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1003_t002_miri_ch3-short_s3d.fits",
+  "size": 32224320
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1003_t001_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1003_t001_miri_ch3-short_s3d.fits",
+  "size": 32253120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o011_t001_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o011_t001_miri_ch2-short_s3d.fits",
+  "size": 33059520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o034_t004_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o034_t004_miri_ch2-short_s3d.fits",
+  "size": 35971200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o038_t004_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o038_t004_miri_ch2-short_s3d.fits",
+  "size": 35971200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o004_t002_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o004_t002_miri_ch2-short_s3d.fits",
+  "size": 35971200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o010_t002_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o010_t002_miri_ch2-short_s3d.fits",
+  "size": 35971200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o012_t002_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o012_t002_miri_ch2-short_s3d.fits",
+  "size": 35971200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o037_t003_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o037_t003_miri_ch2-short_s3d.fits",
+  "size": 35971200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o008_t002_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o008_t002_miri_ch2-short_s3d.fits",
+  "size": 35971200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o006_t002_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o006_t002_miri_ch2-short_s3d.fits",
+  "size": 35971200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o033_t003_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o033_t003_miri_ch2-short_s3d.fits",
+  "size": 35971200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o007_t001_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o007_t001_miri_ch2-short_s3d.fits",
+  "size": 35976960
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o003_t001_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o003_t001_miri_ch2-short_s3d.fits",
+  "size": 35976960
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1002_t001_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1002_t001_miri_ch2-short_s3d.fits",
+  "size": 36020160
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1002_t002_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1002_t002_miri_ch2-short_s3d.fits",
+  "size": 36048960
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o026_t002_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o026_t002_miri_ch2-short_s3d.fits",
+  "size": 37434240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o022_t002_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o022_t002_miri_ch2-short_s3d.fits",
+  "size": 37434240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o024_t002_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o024_t002_miri_ch2-short_s3d.fits",
+  "size": 37434240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o023_t001_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o023_t001_miri_ch2-short_s3d.fits",
+  "size": 37440000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o021_t001_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o021_t001_miri_ch2-short_s3d.fits",
+  "size": 37440000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o025_t001_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o025_t001_miri_ch2-short_s3d.fits",
+  "size": 37440000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o027_t001_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o027_t001_miri_ch2-short_s3d.fits",
+  "size": 37440000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1003_t002_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1003_t002_miri_ch2-short_s3d.fits",
+  "size": 39055680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1003_t001_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1003_t001_miri_ch2-short_s3d.fits",
+  "size": 39084480
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o011_t001_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o011_t001_miri_ch1-short_s3d.fits",
+  "size": 45639360
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o034_t004_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o034_t004_miri_ch1-short_s3d.fits",
+  "size": 49207680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o038_t004_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o038_t004_miri_ch1-short_s3d.fits",
+  "size": 49207680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o004_t002_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o004_t002_miri_ch1-short_s3d.fits",
+  "size": 49207680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o010_t002_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o010_t002_miri_ch1-short_s3d.fits",
+  "size": 49207680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o012_t002_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o012_t002_miri_ch1-short_s3d.fits",
+  "size": 49207680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o037_t003_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o037_t003_miri_ch1-short_s3d.fits",
+  "size": 49207680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o008_t002_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o008_t002_miri_ch1-short_s3d.fits",
+  "size": 49207680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o006_t002_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o006_t002_miri_ch1-short_s3d.fits",
+  "size": 49207680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o033_t003_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o033_t003_miri_ch1-short_s3d.fits",
+  "size": 49207680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o007_t001_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o007_t001_miri_ch1-short_s3d.fits",
+  "size": 49213440
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o003_t001_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o003_t001_miri_ch1-short_s3d.fits",
+  "size": 49213440
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1002_t001_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1002_t001_miri_ch1-short_s3d.fits",
+  "size": 49256640
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1002_t002_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1002_t002_miri_ch1-short_s3d.fits",
+  "size": 49285440
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o026_t002_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o026_t002_miri_ch1-short_s3d.fits",
+  "size": 50981760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o022_t002_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o022_t002_miri_ch1-short_s3d.fits",
+  "size": 50981760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o024_t002_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o024_t002_miri_ch1-short_s3d.fits",
+  "size": 50981760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o021_t001_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o021_t001_miri_ch1-short_s3d.fits",
+  "size": 50987520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o023_t001_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o023_t001_miri_ch1-short_s3d.fits",
+  "size": 50987520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o025_t001_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o025_t001_miri_ch1-short_s3d.fits",
+  "size": 50987520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-o027_t001_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-o027_t001_miri_ch1-short_s3d.fits",
+  "size": 50987520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1003_t002_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1003_t002_miri_ch1-short_s3d.fits",
+  "size": 51024960
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02075-c1003_t001_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2075/jw02075-c1003_t001_miri_ch1-short_s3d.fits",
+  "size": 51053760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o008_t003_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o008_t003_miri_ch4-short_x1d.fits",
+  "size": 259200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o008_t003_miri_ch4-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o008_t003_miri_ch4-medium_x1d.fits",
+  "size": 273600
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o012_t003_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o012_t003_miri_ch4-short_x1d.fits",
+  "size": 273600
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o024_t003_miri_ch4-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o024_t003_miri_ch4-long_x1d.fits",
+  "size": 276480
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o014_t003_miri_ch4-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o014_t003_miri_ch4-long_x1d.fits",
+  "size": 276480
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o012_t003_miri_ch4-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o012_t003_miri_ch4-medium_x1d.fits",
+  "size": 290880
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o008_t003_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o008_t003_miri_ch3-short_x1d.fits",
+  "size": 299520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o012_t003_miri_ch4-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o012_t003_miri_ch4-long_x1d.fits",
+  "size": 305280
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o012_t003_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o012_t003_miri_ch3-short_x1d.fits",
+  "size": 313920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o005_t002_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o005_t002_miri_ch4-short_x1d.fits",
+  "size": 313920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o011_t002_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o011_t002_miri_ch4-short_x1d.fits",
+  "size": 316800
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1011_t002_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1011_t002_miri_ch4-short_x1d.fits",
+  "size": 316800
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o008_t003_miri_ch3-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o008_t003_miri_ch3-medium_x1d.fits",
+  "size": 322560
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o009_t001_miri_ch4-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o009_t001_miri_ch4-long_x1d.fits",
+  "size": 328320
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o011_t002_miri_ch4-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o011_t002_miri_ch4-medium_x1d.fits",
+  "size": 331200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o005_t002_miri_ch4-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o005_t002_miri_ch4-medium_x1d.fits",
+  "size": 331200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o024_t003_miri_ch3-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o024_t003_miri_ch3-long_x1d.fits",
+  "size": 334080
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o014_t003_miri_ch3-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o014_t003_miri_ch3-long_x1d.fits",
+  "size": 334080
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1011_t002_miri_ch4-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1011_t002_miri_ch4-medium_x1d.fits",
+  "size": 334080
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o008_t003_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o008_t003_miri_ch2-short_x1d.fits",
+  "size": 336960
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o012_t003_miri_ch3-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o012_t003_miri_ch3-medium_x1d.fits",
+  "size": 336960
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o005_t002_miri_ch4-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o005_t002_miri_ch4-long_x1d.fits",
+  "size": 345600
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o011_t002_miri_ch4-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o011_t002_miri_ch4-long_x1d.fits",
+  "size": 348480
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o008_t003_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o008_t003_miri_ch1-short_x1d.fits",
+  "size": 351360
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1011_t002_miri_ch4-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1011_t002_miri_ch4-long_x1d.fits",
+  "size": 351360
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o012_t003_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o012_t003_miri_ch2-short_x1d.fits",
+  "size": 354240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o005_t002_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o005_t002_miri_ch3-short_x1d.fits",
+  "size": 354240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o011_t002_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o011_t002_miri_ch3-short_x1d.fits",
+  "size": 357120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1011_t002_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1011_t002_miri_ch3-short_x1d.fits",
+  "size": 360000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o001_t001_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o001_t001_miri_ch4-short_x1d.fits",
+  "size": 360000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o012_t003_miri_ch3-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o012_t003_miri_ch3-long_x1d.fits",
+  "size": 362880
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o007_t001_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o007_t001_miri_ch4-short_x1d.fits",
+  "size": 362880
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o008_t003_miri_ch2-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o008_t003_miri_ch2-medium_x1d.fits",
+  "size": 365760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o012_t003_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o012_t003_miri_ch1-short_x1d.fits",
+  "size": 365760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1008_t001_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1008_t001_miri_ch4-short_x1d.fits",
+  "size": 365760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o001_t001_miri_ch4-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o001_t001_miri_ch4-medium_x1d.fits",
+  "size": 374400
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o005_t002_miri_ch3-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o005_t002_miri_ch3-medium_x1d.fits",
+  "size": 377280
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o012_t003_miri_ch2-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o012_t003_miri_ch2-medium_x1d.fits",
+  "size": 380160
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o011_t002_miri_ch3-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o011_t002_miri_ch3-medium_x1d.fits",
+  "size": 380160
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o007_t001_miri_ch4-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o007_t001_miri_ch4-medium_x1d.fits",
+  "size": 380160
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o008_t003_miri_ch1-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o008_t003_miri_ch1-medium_x1d.fits",
+  "size": 383040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o024_t003_miri_ch2-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o024_t003_miri_ch2-long_x1d.fits",
+  "size": 383040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o014_t003_miri_ch2-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o014_t003_miri_ch2-long_x1d.fits",
+  "size": 383040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1011_t002_miri_ch3-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1011_t002_miri_ch3-medium_x1d.fits",
+  "size": 383040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1008_t001_miri_ch4-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1008_t001_miri_ch4-medium_x1d.fits",
+  "size": 383040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o009_t001_miri_ch3-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o009_t001_miri_ch3-long_x1d.fits",
+  "size": 385920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o005_t002_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o005_t002_miri_ch2-short_x1d.fits",
+  "size": 391680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o011_t002_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o011_t002_miri_ch2-short_x1d.fits",
+  "size": 394560
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o012_t003_miri_ch1-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o012_t003_miri_ch1-medium_x1d.fits",
+  "size": 397440
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1011_t002_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1011_t002_miri_ch2-short_x1d.fits",
+  "size": 397440
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o024_t003_miri_ch1-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o024_t003_miri_ch1-long_x1d.fits",
+  "size": 400320
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o014_t003_miri_ch1-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o014_t003_miri_ch1-long_x1d.fits",
+  "size": 400320
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o001_t001_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o001_t001_miri_ch3-short_x1d.fits",
+  "size": 400320
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o005_t002_miri_ch3-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o005_t002_miri_ch3-long_x1d.fits",
+  "size": 403200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o011_t002_miri_ch3-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o011_t002_miri_ch3-long_x1d.fits",
+  "size": 406080
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o005_t002_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o005_t002_miri_ch1-short_x1d.fits",
+  "size": 406080
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1011_t002_miri_ch3-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1011_t002_miri_ch3-long_x1d.fits",
+  "size": 406080
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o007_t001_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o007_t001_miri_ch3-short_x1d.fits",
+  "size": 406080
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1008_t001_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1008_t001_miri_ch3-short_x1d.fits",
+  "size": 406080
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o011_t002_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o011_t002_miri_ch1-short_x1d.fits",
+  "size": 408960
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1011_t002_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1011_t002_miri_ch1-short_x1d.fits",
+  "size": 408960
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o012_t003_miri_ch2-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o012_t003_miri_ch2-long_x1d.fits",
+  "size": 414720
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o005_t002_miri_ch2-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o005_t002_miri_ch2-medium_x1d.fits",
+  "size": 420480
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o011_t002_miri_ch2-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o011_t002_miri_ch2-medium_x1d.fits",
+  "size": 423360
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o001_t001_miri_ch3-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o001_t001_miri_ch3-medium_x1d.fits",
+  "size": 423360
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1011_t002_miri_ch2-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1011_t002_miri_ch2-medium_x1d.fits",
+  "size": 426240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o007_t001_miri_ch3-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o007_t001_miri_ch3-medium_x1d.fits",
+  "size": 426240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o012_t003_miri_ch1-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o012_t003_miri_ch1-long_x1d.fits",
+  "size": 429120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1008_t001_miri_ch3-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1008_t001_miri_ch3-medium_x1d.fits",
+  "size": 429120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o009_t001_miri_ch2-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o009_t001_miri_ch2-long_x1d.fits",
+  "size": 434880
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o005_t002_miri_ch1-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o005_t002_miri_ch1-medium_x1d.fits",
+  "size": 437760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o001_t001_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o001_t001_miri_ch2-short_x1d.fits",
+  "size": 437760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o011_t002_miri_ch1-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o011_t002_miri_ch1-medium_x1d.fits",
+  "size": 440640
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1011_t002_miri_ch1-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1011_t002_miri_ch1-medium_x1d.fits",
+  "size": 440640
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o007_t001_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o007_t001_miri_ch2-short_x1d.fits",
+  "size": 443520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1008_t001_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1008_t001_miri_ch2-short_x1d.fits",
+  "size": 443520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o005_t002_miri_ch2-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o005_t002_miri_ch2-long_x1d.fits",
+  "size": 452160
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o009_t001_miri_ch1-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o009_t001_miri_ch1-long_x1d.fits",
+  "size": 452160
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o001_t001_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o001_t001_miri_ch1-short_x1d.fits",
+  "size": 452160
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o011_t002_miri_ch2-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o011_t002_miri_ch2-long_x1d.fits",
+  "size": 455040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o007_t001_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o007_t001_miri_ch1-short_x1d.fits",
+  "size": 455040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1011_t002_miri_ch2-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1011_t002_miri_ch2-long_x1d.fits",
+  "size": 457920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1008_t001_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1008_t001_miri_ch1-short_x1d.fits",
+  "size": 457920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o001_t001_miri_ch2-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o001_t001_miri_ch2-medium_x1d.fits",
+  "size": 466560
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o005_t002_miri_ch1-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o005_t002_miri_ch1-long_x1d.fits",
+  "size": 469440
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o011_t002_miri_ch1-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o011_t002_miri_ch1-long_x1d.fits",
+  "size": 472320
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o007_t001_miri_ch2-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o007_t001_miri_ch2-medium_x1d.fits",
+  "size": 472320
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1008_t001_miri_ch2-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1008_t001_miri_ch2-medium_x1d.fits",
+  "size": 472320
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1011_t002_miri_ch1-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1011_t002_miri_ch1-long_x1d.fits",
+  "size": 475200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o001_t001_miri_ch1-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o001_t001_miri_ch1-medium_x1d.fits",
+  "size": 483840
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o007_t001_miri_ch1-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o007_t001_miri_ch1-medium_x1d.fits",
+  "size": 486720
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1008_t001_miri_ch1-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1008_t001_miri_ch1-medium_x1d.fits",
+  "size": 489600
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o008_t003_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o008_t003_miri_ch4-short_s3d.fits",
+  "size": 8570880
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o012_t003_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o012_t003_miri_ch4-short_s3d.fits",
+  "size": 8582400
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o014_t003_miri_ch4-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o014_t003_miri_ch4-long_s3d.fits",
+  "size": 9872640
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o008_t003_miri_ch4-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o008_t003_miri_ch4-medium_s3d.fits",
+  "size": 9953280
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o012_t003_miri_ch4-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o012_t003_miri_ch4-medium_s3d.fits",
+  "size": 9964800
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o005_t002_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o005_t002_miri_ch4-short_s3d.fits",
+  "size": 10252800
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o024_t003_miri_ch4-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o024_t003_miri_ch4-long_s3d.fits",
+  "size": 11243520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o012_t003_miri_ch4-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o012_t003_miri_ch4-long_s3d.fits",
+  "size": 11269440
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o011_t002_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o011_t002_miri_ch4-short_s3d.fits",
+  "size": 11465280
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1011_t002_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1011_t002_miri_ch4-short_s3d.fits",
+  "size": 11471040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o005_t002_miri_ch4-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o005_t002_miri_ch4-medium_s3d.fits",
+  "size": 11900160
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o011_t002_miri_ch4-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o011_t002_miri_ch4-medium_s3d.fits",
+  "size": 13320000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1011_t002_miri_ch4-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1011_t002_miri_ch4-medium_s3d.fits",
+  "size": 13325760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o005_t002_miri_ch4-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o005_t002_miri_ch4-long_s3d.fits",
+  "size": 13466880
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o011_t002_miri_ch4-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o011_t002_miri_ch4-long_s3d.fits",
+  "size": 15071040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1011_t002_miri_ch4-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1011_t002_miri_ch4-long_s3d.fits",
+  "size": 15076800
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o001_t001_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o001_t001_miri_ch4-short_s3d.fits",
+  "size": 17925120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o007_t001_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o007_t001_miri_ch4-short_s3d.fits",
+  "size": 18679680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1008_t001_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1008_t001_miri_ch4-short_s3d.fits",
+  "size": 18682560
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o001_t001_miri_ch4-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o001_t001_miri_ch4-medium_s3d.fits",
+  "size": 20828160
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o007_t001_miri_ch4-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o007_t001_miri_ch4-medium_s3d.fits",
+  "size": 21709440
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1008_t001_miri_ch4-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1008_t001_miri_ch4-medium_s3d.fits",
+  "size": 21712320
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o008_t003_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o008_t003_miri_ch3-short_s3d.fits",
+  "size": 21925440
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o012_t003_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o012_t003_miri_ch3-short_s3d.fits",
+  "size": 21936960
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o009_t001_miri_ch4-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o009_t001_miri_ch4-long_s3d.fits",
+  "size": 23520960
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o008_t003_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o008_t003_miri_ch2-short_s3d.fits",
+  "size": 23780160
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o012_t003_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o012_t003_miri_ch2-short_s3d.fits",
+  "size": 23791680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o008_t003_miri_ch3-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o008_t003_miri_ch3-medium_s3d.fits",
+  "size": 24171840
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o012_t003_miri_ch3-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o012_t003_miri_ch3-medium_s3d.fits",
+  "size": 24183360
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o014_t003_miri_ch3-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o014_t003_miri_ch3-long_s3d.fits",
+  "size": 25174080
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o014_t003_miri_ch2-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o014_t003_miri_ch2-long_s3d.fits",
+  "size": 26994240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o008_t003_miri_ch2-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o008_t003_miri_ch2-medium_s3d.fits",
+  "size": 27524160
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o012_t003_miri_ch2-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o012_t003_miri_ch2-medium_s3d.fits",
+  "size": 27535680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o012_t003_miri_ch3-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o012_t003_miri_ch3-long_s3d.fits",
+  "size": 27838080
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o008_t003_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o008_t003_miri_ch1-short_s3d.fits",
+  "size": 28411200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o012_t003_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o012_t003_miri_ch1-short_s3d.fits",
+  "size": 28422720
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o024_t003_miri_ch3-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o024_t003_miri_ch3-long_s3d.fits",
+  "size": 29229120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o005_t002_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o005_t002_miri_ch3-short_s3d.fits",
+  "size": 29655360
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o024_t003_miri_ch2-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o024_t003_miri_ch2-long_s3d.fits",
+  "size": 31786560
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o012_t003_miri_ch2-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o012_t003_miri_ch2-long_s3d.fits",
+  "size": 31812480
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o011_t002_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o011_t002_miri_ch3-short_s3d.fits",
+  "size": 32112000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1011_t002_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1011_t002_miri_ch3-short_s3d.fits",
+  "size": 32117760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o014_t003_miri_ch1-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o014_t003_miri_ch1-long_s3d.fits",
+  "size": 32374080
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o008_t003_miri_ch1-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o008_t003_miri_ch1-medium_s3d.fits",
+  "size": 32788800
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o012_t003_miri_ch1-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o012_t003_miri_ch1-medium_s3d.fits",
+  "size": 32800320
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o005_t002_miri_ch3-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o005_t002_miri_ch3-medium_s3d.fits",
+  "size": 34344000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o005_t002_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o005_t002_miri_ch2-short_s3d.fits",
+  "size": 34344000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o011_t002_miri_ch3-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o011_t002_miri_ch3-medium_s3d.fits",
+  "size": 35867520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1011_t002_miri_ch3-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1011_t002_miri_ch3-medium_s3d.fits",
+  "size": 35873280
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o011_t002_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o011_t002_miri_ch2-short_s3d.fits",
+  "size": 37330560
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1011_t002_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1011_t002_miri_ch2-short_s3d.fits",
+  "size": 37336320
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o024_t003_miri_ch1-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o024_t003_miri_ch1-long_s3d.fits",
+  "size": 37788480
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o012_t003_miri_ch1-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o012_t003_miri_ch1-long_s3d.fits",
+  "size": 37814400
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o005_t002_miri_ch3-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o005_t002_miri_ch3-long_s3d.fits",
+  "size": 38053440
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o005_t002_miri_ch2-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o005_t002_miri_ch2-medium_s3d.fits",
+  "size": 39746880
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o011_t002_miri_ch3-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o011_t002_miri_ch3-long_s3d.fits",
+  "size": 41281920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1011_t002_miri_ch3-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1011_t002_miri_ch3-long_s3d.fits",
+  "size": 41287680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o011_t002_miri_ch2-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o011_t002_miri_ch2-medium_s3d.fits",
+  "size": 43205760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1011_t002_miri_ch2-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1011_t002_miri_ch2-medium_s3d.fits",
+  "size": 43211520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o005_t002_miri_ch2-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o005_t002_miri_ch2-long_s3d.fits",
+  "size": 45921600
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o005_t002_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o005_t002_miri_ch1-short_s3d.fits",
+  "size": 46889280
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o011_t002_miri_ch2-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o011_t002_miri_ch2-long_s3d.fits",
+  "size": 49921920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1011_t002_miri_ch2-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1011_t002_miri_ch2-long_s3d.fits",
+  "size": 49927680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o011_t002_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o011_t002_miri_ch1-short_s3d.fits",
+  "size": 50520960
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1011_t002_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1011_t002_miri_ch1-short_s3d.fits",
+  "size": 50526720
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o005_t002_miri_ch1-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o005_t002_miri_ch1-medium_s3d.fits",
+  "size": 54123840
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o001_t001_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o001_t001_miri_ch3-short_s3d.fits",
+  "size": 55437120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o007_t001_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o007_t001_miri_ch3-short_s3d.fits",
+  "size": 57193920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1008_t001_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1008_t001_miri_ch3-short_s3d.fits",
+  "size": 57196800
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o011_t002_miri_ch1-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o011_t002_miri_ch1-medium_s3d.fits",
+  "size": 58320000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1011_t002_miri_ch1-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1011_t002_miri_ch1-medium_s3d.fits",
+  "size": 58325760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o005_t002_miri_ch1-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o005_t002_miri_ch1-long_s3d.fits",
+  "size": 62418240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o001_t001_miri_ch3-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o001_t001_miri_ch3-medium_s3d.fits",
+  "size": 62441280
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o007_t001_miri_ch3-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o007_t001_miri_ch3-medium_s3d.fits",
+  "size": 66271680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1008_t001_miri_ch3-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1008_t001_miri_ch3-medium_s3d.fits",
+  "size": 66274560
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o011_t002_miri_ch1-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o011_t002_miri_ch1-long_s3d.fits",
+  "size": 67259520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1011_t002_miri_ch1-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1011_t002_miri_ch1-long_s3d.fits",
+  "size": 67265280
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o001_t001_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o001_t001_miri_ch2-short_s3d.fits",
+  "size": 72025920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o009_t001_miri_ch3-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o009_t001_miri_ch3-long_s3d.fits",
+  "size": 76250880
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o007_t001_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o007_t001_miri_ch2-short_s3d.fits",
+  "size": 76317120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1008_t001_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1008_t001_miri_ch2-short_s3d.fits",
+  "size": 76320000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o001_t001_miri_ch2-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o001_t001_miri_ch2-medium_s3d.fits",
+  "size": 85734720
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o007_t001_miri_ch2-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o007_t001_miri_ch2-medium_s3d.fits",
+  "size": 88367040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1008_t001_miri_ch2-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1008_t001_miri_ch2-medium_s3d.fits",
+  "size": 88369920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o009_t001_miri_ch2-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o009_t001_miri_ch2-long_s3d.fits",
+  "size": 102070080
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o001_t001_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o001_t001_miri_ch1-short_s3d.fits",
+  "size": 107496000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o007_t001_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o007_t001_miri_ch1-short_s3d.fits",
+  "size": 112950720
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1008_t001_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1008_t001_miri_ch1-short_s3d.fits",
+  "size": 112953600
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o001_t001_miri_ch1-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o001_t001_miri_ch1-medium_s3d.fits",
+  "size": 124130880
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o007_t001_miri_ch1-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o007_t001_miri_ch1-medium_s3d.fits",
+  "size": 130415040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-c1008_t001_miri_ch1-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-c1008_t001_miri_ch1-medium_s3d.fits",
+  "size": 130417920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw02491-o009_t001_miri_ch1-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/2491/jw02491-o009_t001_miri_ch1-long_s3d.fits",
+  "size": 150396480
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o005_t002_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o005_t002_miri_ch4-short_x1d.fits",
+  "size": 374400
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1007_t002_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1007_t002_miri_ch4-short_x1d.fits",
+  "size": 377280
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o005_t002_miri_ch4-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o005_t002_miri_ch4-medium_x1d.fits",
+  "size": 388800
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1007_t002_miri_ch4-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1007_t002_miri_ch4-medium_x1d.fits",
+  "size": 394560
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o005_t002_miri_ch4-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o005_t002_miri_ch4-long_x1d.fits",
+  "size": 406080
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1007_t002_miri_ch4-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1007_t002_miri_ch4-long_x1d.fits",
+  "size": 408960
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o005_t002_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o005_t002_miri_ch3-short_x1d.fits",
+  "size": 414720
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1007_t002_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1007_t002_miri_ch3-short_x1d.fits",
+  "size": 420480
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o011_t001_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o011_t001_miri_ch4-short_x1d.fits",
+  "size": 429120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1011_t001_miri_ch4-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1011_t001_miri_ch4-short_x1d.fits",
+  "size": 432000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o005_t002_miri_ch3-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o005_t002_miri_ch3-medium_x1d.fits",
+  "size": 437760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1007_t002_miri_ch3-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1007_t002_miri_ch3-medium_x1d.fits",
+  "size": 440640
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o011_t001_miri_ch4-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o011_t001_miri_ch4-medium_x1d.fits",
+  "size": 443520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1011_t001_miri_ch4-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1011_t001_miri_ch4-medium_x1d.fits",
+  "size": 449280
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o005_t002_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o005_t002_miri_ch2-short_x1d.fits",
+  "size": 452160
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1007_t002_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1007_t002_miri_ch2-short_x1d.fits",
+  "size": 457920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o011_t001_miri_ch4-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o011_t001_miri_ch4-long_x1d.fits",
+  "size": 460800
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o005_t002_miri_ch3-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o005_t002_miri_ch3-long_x1d.fits",
+  "size": 463680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1011_t001_miri_ch4-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1011_t001_miri_ch4-long_x1d.fits",
+  "size": 463680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o005_t002_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o005_t002_miri_ch1-short_x1d.fits",
+  "size": 466560
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1007_t002_miri_ch3-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1007_t002_miri_ch3-long_x1d.fits",
+  "size": 466560
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o011_t001_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o011_t001_miri_ch3-short_x1d.fits",
+  "size": 469440
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1007_t002_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1007_t002_miri_ch1-short_x1d.fits",
+  "size": 469440
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1011_t001_miri_ch3-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1011_t001_miri_ch3-short_x1d.fits",
+  "size": 472320
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o005_t002_miri_ch2-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o005_t002_miri_ch2-medium_x1d.fits",
+  "size": 480960
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1007_t002_miri_ch2-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1007_t002_miri_ch2-medium_x1d.fits",
+  "size": 486720
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o011_t001_miri_ch3-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o011_t001_miri_ch3-medium_x1d.fits",
+  "size": 492480
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1011_t001_miri_ch3-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1011_t001_miri_ch3-medium_x1d.fits",
+  "size": 495360
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o005_t002_miri_ch1-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o005_t002_miri_ch1-medium_x1d.fits",
+  "size": 498240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1007_t002_miri_ch1-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1007_t002_miri_ch1-medium_x1d.fits",
+  "size": 501120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o011_t001_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o011_t001_miri_ch2-short_x1d.fits",
+  "size": 506880
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1011_t001_miri_ch2-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1011_t001_miri_ch2-short_x1d.fits",
+  "size": 509760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o005_t002_miri_ch2-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o005_t002_miri_ch2-long_x1d.fits",
+  "size": 512640
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o011_t001_miri_ch3-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o011_t001_miri_ch3-long_x1d.fits",
+  "size": 515520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o011_t001_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o011_t001_miri_ch1-short_x1d.fits",
+  "size": 518400
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1007_t002_miri_ch2-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1007_t002_miri_ch2-long_x1d.fits",
+  "size": 518400
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1011_t001_miri_ch3-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1011_t001_miri_ch3-long_x1d.fits",
+  "size": 521280
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1011_t001_miri_ch1-short_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1011_t001_miri_ch1-short_x1d.fits",
+  "size": 524160
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o005_t002_miri_ch1-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o005_t002_miri_ch1-long_x1d.fits",
+  "size": 529920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1007_t002_miri_ch1-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1007_t002_miri_ch1-long_x1d.fits",
+  "size": 532800
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o011_t001_miri_ch2-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o011_t001_miri_ch2-medium_x1d.fits",
+  "size": 535680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1011_t001_miri_ch2-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1011_t001_miri_ch2-medium_x1d.fits",
+  "size": 538560
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o011_t001_miri_ch1-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o011_t001_miri_ch1-medium_x1d.fits",
+  "size": 550080
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1011_t001_miri_ch1-medium_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1011_t001_miri_ch1-medium_x1d.fits",
+  "size": 555840
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o011_t001_miri_ch2-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o011_t001_miri_ch2-long_x1d.fits",
+  "size": 567360
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1011_t001_miri_ch2-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1011_t001_miri_ch2-long_x1d.fits",
+  "size": 570240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o011_t001_miri_ch1-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o011_t001_miri_ch1-long_x1d.fits",
+  "size": 581760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1011_t001_miri_ch1-long_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1011_t001_miri_ch1-long_x1d.fits",
+  "size": 587520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o005_t002_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o005_t002_miri_ch4-short_s3d.fits",
+  "size": 15687360
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1007_t002_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1007_t002_miri_ch4-short_s3d.fits",
+  "size": 15693120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o011_t001_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o011_t001_miri_ch4-short_s3d.fits",
+  "size": 17997120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1011_t001_miri_ch4-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1011_t001_miri_ch4-short_s3d.fits",
+  "size": 18000000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o005_t002_miri_ch4-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o005_t002_miri_ch4-medium_s3d.fits",
+  "size": 18218880
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1007_t002_miri_ch4-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1007_t002_miri_ch4-medium_s3d.fits",
+  "size": 18227520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o005_t002_miri_ch4-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o005_t002_miri_ch4-long_s3d.fits",
+  "size": 20615040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1007_t002_miri_ch4-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1007_t002_miri_ch4-long_s3d.fits",
+  "size": 20623680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o011_t001_miri_ch4-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o011_t001_miri_ch4-medium_s3d.fits",
+  "size": 20900160
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1011_t001_miri_ch4-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1011_t001_miri_ch4-medium_s3d.fits",
+  "size": 20903040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o011_t001_miri_ch4-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o011_t001_miri_ch4-long_s3d.fits",
+  "size": 23653440
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1011_t001_miri_ch4-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1011_t001_miri_ch4-long_s3d.fits",
+  "size": 23656320
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o005_t002_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o005_t002_miri_ch3-short_s3d.fits",
+  "size": 46126080
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1007_t002_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1007_t002_miri_ch3-short_s3d.fits",
+  "size": 46131840
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o005_t002_miri_ch3-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o005_t002_miri_ch3-medium_s3d.fits",
+  "size": 51641280
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1007_t002_miri_ch3-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1007_t002_miri_ch3-medium_s3d.fits",
+  "size": 51649920
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o011_t001_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o011_t001_miri_ch3-short_s3d.fits",
+  "size": 55509120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1011_t001_miri_ch3-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1011_t001_miri_ch3-short_s3d.fits",
+  "size": 55512000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o005_t002_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o005_t002_miri_ch2-short_s3d.fits",
+  "size": 57896640
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1007_t002_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1007_t002_miri_ch2-short_s3d.fits",
+  "size": 57905280
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o005_t002_miri_ch3-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o005_t002_miri_ch3-long_s3d.fits",
+  "size": 59463360
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1007_t002_miri_ch3-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1007_t002_miri_ch3-long_s3d.fits",
+  "size": 59472000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o011_t001_miri_ch3-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o011_t001_miri_ch3-medium_s3d.fits",
+  "size": 62513280
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1011_t001_miri_ch3-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1011_t001_miri_ch3-medium_s3d.fits",
+  "size": 62516160
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o005_t002_miri_ch2-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o005_t002_miri_ch2-medium_s3d.fits",
+  "size": 69359040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1007_t002_miri_ch2-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1007_t002_miri_ch2-medium_s3d.fits",
+  "size": 69367680
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o011_t001_miri_ch3-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o011_t001_miri_ch3-long_s3d.fits",
+  "size": 71971200
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1011_t001_miri_ch3-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1011_t001_miri_ch3-long_s3d.fits",
+  "size": 71974080
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o011_t001_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o011_t001_miri_ch2-short_s3d.fits",
+  "size": 72095040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1011_t001_miri_ch2-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1011_t001_miri_ch2-short_s3d.fits",
+  "size": 72100800
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o005_t002_miri_ch2-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o005_t002_miri_ch2-long_s3d.fits",
+  "size": 77457600
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1007_t002_miri_ch2-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1007_t002_miri_ch2-long_s3d.fits",
+  "size": 77466240
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o011_t001_miri_ch2-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o011_t001_miri_ch2-medium_s3d.fits",
+  "size": 83465280
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1011_t001_miri_ch2-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1011_t001_miri_ch2-medium_s3d.fits",
+  "size": 83471040
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o005_t002_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o005_t002_miri_ch1-short_s3d.fits",
+  "size": 84818880
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1007_t002_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1007_t002_miri_ch1-short_s3d.fits",
+  "size": 84827520
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o011_t001_miri_ch2-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o011_t001_miri_ch2-long_s3d.fits",
+  "size": 96459840
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1011_t001_miri_ch2-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1011_t001_miri_ch2-long_s3d.fits",
+  "size": 96465600
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o005_t002_miri_ch1-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o005_t002_miri_ch1-medium_s3d.fits",
+  "size": 97917120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1007_t002_miri_ch1-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1007_t002_miri_ch1-medium_s3d.fits",
+  "size": 97925760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o011_t001_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o011_t001_miri_ch1-short_s3d.fits",
+  "size": 107565120
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1011_t001_miri_ch1-short_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1011_t001_miri_ch1-short_s3d.fits",
+  "size": 107570880
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o005_t002_miri_ch1-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o005_t002_miri_ch1-long_s3d.fits",
+  "size": 112950720
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1007_t002_miri_ch1-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1007_t002_miri_ch1-long_s3d.fits",
+  "size": 112959360
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o011_t001_miri_ch1-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o011_t001_miri_ch1-medium_s3d.fits",
+  "size": 124200000
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1011_t001_miri_ch1-medium_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1011_t001_miri_ch1-medium_s3d.fits",
+  "size": 124205760
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-o011_t001_miri_ch1-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-o011_t001_miri_ch1-long_s3d.fits",
+  "size": 143265600
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw03166-c1011_t001_miri_ch1-long_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/3166/jw03166-c1011_t001_miri_ch1-long_s3d.fits",
+  "size": 143271360
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw06095-o003_t001_nirspec_g395h-f290lp_x1d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/6095/jw06095-o003_t001_nirspec_g395h-f290lp_x1d.fits",
+  "size": 696960
+ },
+ {
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw06095-o003_t001_nirspec_g395h-f290lp_s3d.fits",
+  "dest": "/media/rendier/Telescope Data/BulletCluster/Dust/Sagittarius_A_star/JWST/6095/jw06095-o003_t001_nirspec_g395h-f290lp_s3d.fits",
+  "size": 174983040
+ }
+]

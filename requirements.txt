@@ -10,3 +10,5 @@ reproject>=0.21  # tested 0.21.0
 requests>=2.34  # tested 2.34.2
 scipy>=1.18  # tested 1.18.0
 sep>=1.4  # tested 1.4.1
+RM-Tools>=1.5  # tested 1.5.0
+selenium>=4.54  # tested 4.54.0

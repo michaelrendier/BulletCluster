@@ -9,7 +9,7 @@ Cody: a lensed photon may be accelerated past the mass and regain some of the fr
 A separate unlensed comparison galaxy cannot work: a galaxy's distance is usually obtained from its redshift, and two galaxies at one distance differ in redshift by their own motions.
 Four images of ONE quasar remove both: same source, same distance, same motion; only the paths differ. This tests for a **path-dependent** shift. A shift identical on all four paths would not show here.
 
-## What is already established (script `../../ContextPlease/claude/scratchpad/2026-12-03_slingshot_moving_lens/`, 2026-10-20 tests)
+## What is already established (script `moving_lens.py`, output `out/moving_lens_results.txt`;, 2026-10-20 tests)
 Static lens: net shift exactly zero. Moving lens: ∓4MV/b (≈ 5×10⁻⁷ for cluster values), either sign. Longer path: slightly MORE redshift (7×10⁻¹¹ per year). All are far below what this data can resolve.
 
 ## Data (on disk; read only)

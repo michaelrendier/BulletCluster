@@ -1,0 +1,12 @@
+moving lens: V > 0 = mass moving TOWARD the side the ray passes on
+     M/b      V/c   A (field integral)     B (bend + boost)         -4MV/b
+   1e-04    1e-03      -3.99999800e-07      -4.00117842e-07    -4.0000e-07
+   1e-04   -1e-03       3.99999800e-07       4.00117842e-07     4.0000e-07
+   1e-05    3e-03      -1.19999460e-07      -1.20003534e-07    -1.2000e-07
+   1e-05   -3e-03       1.19999460e-07       1.20003534e-07     1.2000e-07
+   1e-04    0e+00       0.00000000e+00       0.00000000e+00    -0.0000e+00
+
+mean over all transverse directions of motion: 0.00e+00
+cluster (deflection 30", 1000 km/s): |dnu/nu| = v*alpha = 4.85e-07;  a z=1 photon has lost 0.5 of its frequency
+longer path by  1 yr: EXTRA redshift (1+z2)/(1+z1) - 1 = +7.16e-11
+longer path by 10 yr: EXTRA redshift (1+z2)/(1+z1) - 1 = +7.16e-10

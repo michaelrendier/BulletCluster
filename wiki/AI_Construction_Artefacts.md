@@ -1,6 +1,6 @@
 # AI Construction Artefacts in BulletCluster
 
-**Status:** standard page, generated 2026-11-28; written by Claude Code (Claude Sonnet 5.5) at the author's direction. Master document, taxonomy and register: [`AI_CONSTRUCTION_ARTEFACTS.md`](https://github.com/michaelrendier/ContextPlease/blob/main/AI_CONSTRUCTION_ARTEFACTS.md).
+**Status:** standard page, generated 2026-12-15; written by Claude Code (Claude Opus 5.5, claude-opus-5-5) at the author's direction. Master document, taxonomy and register: [`AI_CONSTRUCTION_ARTEFACTS.md`](https://github.com/michaelrendier/ContextPlease/blob/main/AI_CONSTRUCTION_ARTEFACTS.md).
 
 **What this is.** This project is built by a human and AI systems working together. An *AI construction artefact* is a result that an AI system reported as found when its inputs, labels, checks or the request itself had already fixed the answer. The code can be correct and run; the failure is that the result does not answer the question that was asked. Several early results in this work were of this kind; none was published on their strength, and each is recorded here and in the master document instead of deleted.
 
@@ -10,7 +10,13 @@
 
 ## Entries that affect this repository
 
-- None recorded as of 2026-11-28. The rule below applies to all new work.
+- **ACA-021**: README carries a banner (the "N-Shape Theorem, 71 VOAs" row of the repository table).
+
+## Statements changed here (1 lines in 1 files)
+
+The original text of every line is kept in the [changelog](https://github.com/michaelrendier/ContextPlease/blob/main/INFRACTIONS.md).
+
+- `BulletCluster/README.md` (1)
 
 <!-- aca-generated:end -->
 

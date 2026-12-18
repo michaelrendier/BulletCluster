@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "BulletCluster"
+license: GPL-3.0-only
+repository-code: "https://github.com/michaelrendier/BulletCluster"
+authors:
+  - family-names: Allison
+    given-names: Cody Michael
+    alias: Michael Rendier
+    email: the.wandering.god@gmail.com
+    orcid: "https://orcid.org/0009-0007-7239-6760"
+abstract: >-
+  The Bullet Cluster (1E 0657-558) is conventionally cited as the strongest evidence for particle dark matter. This repository makes the opposite argument: **the Bullet Cluster is a Meissner-Abrikosov phase separation event** — a collision that separated the superconducting condensate (baryonic gas, electromagnetically coupled) from the Abrikosov vortex lattice (dark matter, topologically pinned, el
